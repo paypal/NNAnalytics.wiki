@@ -1,9 +1,9 @@
-Initial release:
+**Initial release:**
 
 Please look for issues tagged with "Initial Release". Full project page here: https://github.com/paypal/NNAnalytics/milestone/1
 
 
-Roadmap to ASF:
+**Roadmap to ASF:**
 
 One of the prominent goals of NameNodeAnalytics is to be adopted into HDFS as a standard utility of the NameNode.
 
