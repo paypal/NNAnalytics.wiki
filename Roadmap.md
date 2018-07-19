@@ -9,7 +9,7 @@ There are several prominent feature requests I would like to see as part of NNA:
 2. Automatic Hive data detection / breakdown by utilizing `hive-site.xml`.
 3. Re-enabling the Writer / Operations API.
 
-**Roadmap to ASF:**
+**Road to ASF:**
 
 One of the goals of NameNode Analytics is to be adopted into HDFS as a standard utility of the NameNode.
 
