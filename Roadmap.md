@@ -5,9 +5,9 @@ Please look for issues tagged with "Initial Release". Full project page here: ht
 **Second release:**
 
 There are several prominent feature requests I would like to see as part of NNA:
-# Automatic HBase data detection / breakdown by utilizing `hbase-site.xml`.
-# Automatic Hive data detection / breakdown by utilizing `hive-site.xml`.
-# Re-enabling the Writer / Operations API.
+1. Automatic HBase data detection / breakdown by utilizing `hbase-site.xml`.
+2. Automatic Hive data detection / breakdown by utilizing `hive-site.xml`.
+3. Re-enabling the Writer / Operations API.
 
 **Roadmap to ASF:**
 
