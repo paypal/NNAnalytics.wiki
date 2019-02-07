@@ -5,10 +5,19 @@ Please look for issues tagged with "Initial Release". Full project page here: ht
 **Second release (1.4):**
 
 There are several prominent feature requests I would like to see as part of NNA:
+1. Simpler installation path.
+2. Fix Debian builds.
+
+**Third release (1.5):**
+
+There are several prominent feature requests I would like to see as part of NNA:
 1. Experimental CQEngine-based QueryEngine implementation.
-2. Automatic HBase data detection / breakdown by utilizing `hbase-site.xml`.
-3. Automatic Hive data detection / breakdown by utilizing `hive-site.xml`.
-4. Re-enabling the Writer / Operations API.
+2. Better query performance and types for File Type histograms.
+
+**Fourth release (1.6):**
+
+There are several prominent feature requests I would like to see as part of NNA:
+1. Make use of Apache Hadoop web server classes. Remove SparkJava.
 
 **Road to ASF (2.0):**
 
