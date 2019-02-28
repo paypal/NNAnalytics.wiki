@@ -26,6 +26,11 @@ At this point I would like to push more heavily towards Apache adoption:
 1. Begin to support NNA configuration parameters as part of hdfs-site.xml.
 2. Removal of base installation directory. Make use of Hadoop NameNode working directories.
 
+**Sixth release (1.8):**
+
+At this point I would like to push more heavily towards Apache adoption:
+1. Refactor and reduce code bloat / duplicate code.
+
 **Road to ASF (2.0):**
 
 One of the goals of NameNode Analytics is to be adopted into HDFS as a standard utility of the NameNode.
