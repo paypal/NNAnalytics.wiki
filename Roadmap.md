@@ -18,6 +18,13 @@ There are several prominent feature requests I would like to see as part of NNA:
 
 There are several prominent feature requests I would like to see as part of NNA:
 1. Make use of Apache Hadoop web server classes. Remove SparkJava.
+2. Shrink builds down to just 3.x Hadoop builds only.
+
+**Fifth release (1.7):**
+
+At this point I would like to push more heavily towards Apache adoption:
+1. Begin to support NNA configuration parameters as part of hdfs-site.xml.
+2. Removal of base installation directory. Make use of Hadoop NameNode working directories.
 
 **Road to ASF (2.0):**
 
