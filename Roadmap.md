@@ -29,7 +29,8 @@ At this point I would like to push more heavily towards Apache adoption:
 **Sixth release (1.8):**
 
 At this point I would like to push more heavily towards Apache adoption:
-1. Refactor and reduce code bloat / duplicate code.
+1. NNA only launched via ServicePlugin on non-Active NameNode.
+2. Refactor and reduce code bloat / duplicate code.
 
 **Road to ASF (2.0):**
 
